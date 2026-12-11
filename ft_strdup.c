@@ -14,7 +14,7 @@ char *ft_strdup(char *s)
         return "eror";
     }
 
-    char *a = ft_strcpy(dup,s);
+    ft_strcpy(dup,s);
 
-    return a;
+    return dup;
 }
