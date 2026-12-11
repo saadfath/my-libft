@@ -9,6 +9,7 @@ char *ft_strcpy(char *dest, char *src)
         i++;
         src++;
     }
+    dest[i] = '\0';
     return dest;
     
 }   
