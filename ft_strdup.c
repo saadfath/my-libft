@@ -1,6 +1,12 @@
 #include<stdlib.h>
+#include<stdio.h>
 
-char *strdup(char *s)
+int ft_strlen(char *str);
+
+char *ft_strdup(char *s)
 {
-    
+    int size = ft_strlen(s);
+
+    printf("%d", size);
+
 }

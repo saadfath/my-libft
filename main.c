@@ -1,9 +1,9 @@
 #include<stdio.h>
 #include<unistd.h>
 
-char *strdup(char *s);
+char *ft_strdup(char *s);
 
 int main()
 {
-
+    ft_strdup("saad fathi");
 }
